@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#090909">
+  <meta name="robots" content="noindex,nofollow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; font-src 'self'; connect-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer"><link rel="icon" href="data:,">
+<title>Концепт · PDR Авто Студия · Москва</title>
+  <link rel="preload" href="../assets/auto/hero.webp" as="image">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../assets/dialog.css"><script defer src="../assets/dialog.js"></script>
+<script defer src="site.js"></script>
+</head>
+<body class="pdr" data-demo="auto">
+<!-- Независимый концепт. Иллюстративные фотографии: Moses Malik Roldan, yokatan, Roel Oosterwijk, Nick Jones (Unsplash). -->
+  <svg width="0" height="0" class="icons" aria-hidden="true" focusable="false"><defs>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="M5 12l4 4L19 6" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M4.5 12h15M12 4.5v15" fill="none" stroke="currentColor" stroke-width="2.05" stroke-linecap="round"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1116 0zM15 10a3 3 0 11-6 0 3 3 0 116 0Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="time" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7" fill="none"/><path d="M12 6v6l4 2" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.7"/></symbol>
+    <symbol id="star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2l3.05 6.36L22 9.43l-5.01 4.91L18.21 21 12 17.73 5.79 21 7 14.34 2 9.43l6.95-1.07z"/></symbol>
+  </defs></svg>
+  <div id="showroom" data-current="studio">
+    <i class="ambience" aria-hidden="true"></i>
+    <header>
+      <button class="logo" type="button" aria-label="PDR Авто Студия, в студию" data-go="studio"><span>PDR</span><i></i><i></i></button>
+      <nav class="tabs" role="tablist" aria-label="Разделы шоурума">
+        <i class="pill" aria-hidden="true"></i>
+        <button id="s-studio" role="tab" aria-selected="true" aria-controls="studio" type="button" aria-label="01 Студия"><em>01</em><span>Студия</span></button>
+        <button id="s-zones" role="tab" aria-selected="false" tabindex="-1" aria-controls="zones" type="button" aria-label="02 Вмятина"><em>02</em><span>Вмятина</span></button>
+        <button id="s-services" role="tab" aria-selected="false" tabindex="-1" aria-controls="services" type="button" aria-label="03 3 ракурса"><em>03</em><span>3 ракурса</span></button>
+        <button id="s-contact" role="tab" aria-selected="false" tabindex="-1" aria-controls="contact" type="button" aria-label="04 Запрос"><em>04</em><span>Запрос</span></button>
+      </nav>
+      <button type="button" id="next" class="step"><span>Далее</span><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+    </header>
+    <main>
+      <section id="studio" class="scene current" role="tabpanel" aria-labelledby="s-studio" aria-hidden="false" tabindex="0">
+        <div class="studio-camera">
+          <div class="hero-photo"><img src="../assets/auto/hero.webp" alt="Красное спортивное купе в студии" width="2400" height="1600" fetchpriority="high"></div>
+          <div class="lettering"><h1 aria-label="PDR Авто Студия">Авто Студия</h1></div>
+          <div class="hero-photo face" aria-hidden="true"><img src="../assets/auto/hero.webp" alt="" width="2400" height="1600"></div>
+        </div>
+        <div class="studio-dock">
+          <div class="offer"><p>Удаление вмятин<br>без покраски</p>
+            <button type="button" data-go="services" class="primary">Фото для мастера <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+          </div>
+          <div class="facts">
+            <button type="button" data-go="services" class="rating" aria-label="Рейтинг студии: 5,0 на Яндекс Картах, 194 отзыва"><svg aria-hidden="true"><use href="#star"/></svg><strong>5,0</strong><span>194 отзыва<span class="dot"> · </span><span class="source">Яндекс Карты</span></span></button>
+            <address><svg aria-hidden="true"><use href="#pin"/></svg><span>Москва</span></address>
+            <div class="hours"><span>Твардовского, 2к4с1</span></div>
+          </div>
+        </div>
+      </section>
+      <section id="zones" class="scene" role="tabpanel" aria-labelledby="s-zones" tabindex="0" aria-hidden="true" inert>
+        <div class="ambient-light" aria-hidden="true"></div>
+        <div class="zones-head">
+          <h2>Где вмятина?</h2>
+          <p>Отметьте повреждённые детали на машине.</p>
+        </div>
+        <div class="zone-camera">
+          <div class="car">
+            <img src="../assets/auto/zones.webp" width="2400" height="1350" alt="Автомобиль для выбора деталей">
+            <svg class="foil" viewBox="0 0 600 337.5" role="presentation" aria-hidden="true">
+     <defs>
+      <linearGradient id="tint" x1="0" x2="0.8" y1="0" y2="1"><stop stop-color="#ffb28b"/><stop offset=".38" stop-color="#ff593e"/><stop offset="1" stop-color="#e71708"/></linearGradient>
+     </defs>
+     <path data-tint="hood" d="M255 126 Q302 120 359 120 Q399 121 454 125 Q460 133 474 170 L351 171 Q303 134 255 126Z"/>
+     <path data-tint="door" d="M142 130 Q165 129 195 131 Q170 173 168 224 L147 222 Q130 181 142 130Z"/>
+     <path data-tint="wing" d="M194 131 Q218 127 245 129 Q234 159 275 168 L224 170 Q212 130 185 157 L185 149Z"/>
+     <path data-tint="roof" d="M168 92 Q202 64 327 78 Q350 80 372 97 Q339 79 219 84 Q189 85 168 92Z"/>
+    </svg>
+            <button class="pin" type="button" aria-label="Капот" data-zone="hood" aria-pressed="false"><svg aria-hidden="true"><use href="#plus"/></svg></button>
+            <button class="pin" type="button" aria-label="Дверь" data-zone="door" aria-pressed="false"><svg aria-hidden="true"><use href="#plus"/></svg></button>
+            <button class="pin" type="button" aria-label="Крыло" data-zone="wing" aria-pressed="false"><svg aria-hidden="true"><use href="#plus"/></svg></button>
+            <button class="pin" type="button" aria-label="Крыша" data-zone="roof" aria-pressed="false"><svg aria-hidden="true"><use href="#plus"/></svg></button>
+          </div>
+        </div>
+        <div class="zones-dock">
+          <div class="count"><span id="quantity" aria-live="polite">Выбрано 0 из 4</span><button type="button" id="clear" disabled>Сбросить</button></div>
+          <div class="parts">
+            <button type="button" data-part="hood" aria-pressed="false">Капот<svg aria-hidden="true"><use href="#plus"/></svg></button>
+            <button type="button" data-part="door" aria-pressed="false">Дверь<svg aria-hidden="true"><use href="#plus"/></svg></button>
+            <button type="button" data-part="wing" aria-pressed="false">Крыло<svg aria-hidden="true"><use href="#plus"/></svg></button>
+            <button type="button" data-part="roof" aria-pressed="false">Крыша<svg aria-hidden="true"><use href="#plus"/></svg></button>
+          </div>
+          <button type="button" class="primary" data-go="contact">К запросу <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        </div>
+      </section>
+      <section id="services" class="scene" role="tabpanel" aria-labelledby="s-services" tabindex="0" aria-hidden="true" inert>
+        <div class="gallery" aria-hidden="true">
+          <img data-photo="film" src="../assets/auto/zones.webp" alt="" class="shown">
+          <img data-photo="polish" src="../assets/auto/optic.webp" alt="">
+          <img data-photo="care" src="../assets/auto/detail.webp" alt="">
+        </div>
+        <div class="service-pane">
+          <h2 class="sr">Как сфотографировать вмятину</h2>
+          <div class="service-options" role="group" aria-label="Три ракурса повреждения">
+            <button type="button" data-service="film" aria-pressed="true"><span>Общий вид</span><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+            <button type="button" data-service="polish" aria-pressed="false"><span>Под углом</span><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+            <button type="button" data-service="care" aria-pressed="false"><span>Крупно</span><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+          </div>
+          <div class="service-caption">
+            <p id="details" aria-live="polite">Снимите всю деталь. В кадре должно быть видно, где находится вмятина и как близко она к краю.</p>
+            <button type="button" id="selectService" class="primary"><span>Указать место</span><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+          </div>
+        </div>
+        <aside aria-label="Подсказки перед обращением" class="review">
+          <div class="review-nav">
+            <div class="avg"><svg aria-hidden="true"><use href="#star"/></svg>5,0<span>194 отзыва · Яндекс Карты</span></div>
+            <div class="arrows">
+              <button type="button" id="prevReview" aria-label="Предыдущая подсказка"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+              <button type="button" id="nextReview" aria-label="Следующая подсказка"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+            </div>
+          </div>
+          <figure id="opinion" aria-live="polite" aria-atomic="true">
+            <blockquote>Один кадр целиком, второй под углом, третий крупно.</blockquote>
+            <figcaption>Три ракурса · Снимки отправьте отдельно</figcaption>
+          </figure>
+        </aside>
+      </section>
+      <section id="contact" class="scene" role="tabpanel" aria-labelledby="s-contact" tabindex="0" aria-hidden="true" inert>
+        <div class="request-art" aria-hidden="true"><img src="../assets/auto/detail.webp" alt=""></div>
+        <div class="contact-pane">
+          <div class="contact-info">
+            <h2>Запрос <br>мастеру</h2>
+            <address>
+              <span>Москва, ул. Твардовского, 2к4с1</span>
+            </address>
+          </div>
+          <form id="requestForm" autocomplete="off">
+            <div class="selection">
+              <span id="scope" aria-live="polite">Место вмятины</span>
+              <button type="button" id="edit">Изменить</button>
+            </div>
+            <label for="model">Марка и модель</label>
+            <input id="model" type="text" placeholder="Например, Volvo XC60" maxlength="64" enterkeyhint="next">
+            <label for="comment">Что с краской на месте вмятины?</label>
+            <input id="comment" type="text" placeholder="Например, без сколов, вмятина около 3 см" maxlength="150" enterkeyhint="done">
+            <div class="demo-actions">
+      <button type="submit" id="reviewDraft" class="primary" aria-haspopup="dialog" aria-controls="ticket" aria-describedby="hint">Отправить заявку</button>
+      <button type="submit" id="messenger" aria-haspopup="dialog" aria-controls="ticket" aria-describedby="hint">Написать в мессенджер</button>
+    </div>
+    <p id="hint">Демо: откроется пример заявки без отправки.</p>
+          </form>
+        </div>
+        
+      </section>
+    </main>
+    <footer><small>Концепт · Фото не из портфолио студии</small></footer>
+  </div>
+<dialog id="ticket" aria-labelledby="ticketLabel" aria-describedby="sample demoNote">
+    <button id="close" type="button" aria-label="Закрыть окно" autofocus>×</button>
+    <h3 id="ticketLabel">Ваша заявка</h3>
+    <p id="sample" tabindex="0"></p>
+    <p id="demoNote">Демо-режим: в рабочем сайте заявка мгновенно улетает вам в WhatsApp / Telegram / MAX или в личную админ-панель учёта заявок.</p>
+    <div class="handoff">
+      <button id="copy" type="button"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M5 16H4a1 1 0 0 1-1-1V5a2 2 0 0 1 2-2h10a1 1 0 0 1 1 1v1"/></svg><span>Скопировать текст</span></button>
+      <p id="feedback" aria-live="polite" role="status">Ничего не отправлено.</p>
+    </div>
+  </dialog>
+</body></html>
+
