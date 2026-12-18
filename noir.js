@@ -7,7 +7,9 @@ const P=[
  {slug:'bath',ru:['УДачные','Бани · Подбор визита','Сравните Малую и Большую бани. Укажите дату, гостей и купель, чтобы увидеть готовый запрос.'],en:['Udachnye Baths','Hospitality · Visit planner','Compare the small and large bathhouses. Set a date, party size and plunge pool to preview your enquiry.']},
  {slug:'pdr',ru:['PDR Авто Студия','Авто · Оценка вмятины','Укажите деталь кузова и откройте подсказки для трёх ракурсов: общий вид, под углом и крупно.'],en:['PDR Auto Studio','Automotive · Dent enquiry','Pick the dented panel and open the guide to three photo angles: wide, diagonal and close-up.']},
  {slug:'d108',ru:['Детейлинг 108','Авто · Выбор услуги','Посмотрите, какие элементы кузова защитить плёнкой, и соберите запрос с выбранными зонами.'],en:['Detailing 108','Automotive · Service selector','See which panels can be protected with film and put the selected areas into an enquiry.']},
- {slug:'strokino',ru:['Строкино','Бани · Сценарий отдыха','Выберите два или три часа, укажите гостей и добавьте бассейн с бильярдом в свой сценарий.'],en:['Strokino Bath','Hospitality · Session planner','Choose a two or three hour session, set your party size and add the pool and billiards to your visit.']}
+ {slug:'strokino',ru:['Строкино','Бани · Сценарий отдыха','Выберите два или три часа, укажите гостей и добавьте бассейн с бильярдом в свой сценарий.'],en:['Strokino Bath','Hospitality · Session planner','Choose a two or three hour session, set your party size and add the pool and billiards to your visit.']},
+ {slug:'asia-spa',ru:['Азия Тайм Спа','СПА · Планировщик визита','Соберите спа-свидание для двоих: ритуалы, дата, повод и романтическое оформление в одной заявке.'],en:['Asia Time Spa','Spa · Couple visit planner','Plan a 130-minute spa date for two: rituals, preferred time, occasion and romantic decor in one enquiry.']},
+ {slug:'beloe-oblako',ru:['Белое Облако Групп','Ремонт · Архитектурный бриф','Выберите маршрут с проектом или с нуля, укажите площадь и отметьте комнаты прямо на плане.'],en:['Beloe Oblako Group','Interiors · Architectural brief','Choose between an existing design or turnkey project, enter the area and click rooms directly on the floor plan.']}
 ];
 const art=(p,detail=false)=>'assets/work/'+p.slug+(detail?'-detail':'')+'.webp';const dest=p=>p.slug+'/index.html';
 let L='ru',currentScene=0,wallReady=false;const mq=window.matchMedia('(prefers-reduced-motion: reduce)'),wantedLang=new URLSearchParams(location.search).get('lang');if(wantedLang==='en')L='en';
@@ -20,8 +22,8 @@ $('#toList').addEventListener('click',()=>document.getElementById('all-works').s
 /* Wall renderer: only the sampled camera/object identity is updated in input handlers.
    Each real thumbnail has a baked warm ink print; only a selected cell adds its colour underprint. */
 const wall=$('#wall'),field=$('#field'),wallGrip=$('#wallGrip');
-const allFrames=[[0, "vista-hero"], [0, "vista-detail"], [1, "ab-hero"], [1, "ab-detail"], [2, "bath-hero"], [2, "bath-detail"], [3, "pdr-hero"], [3, "pdr-detail"], [4, "d108-hero"], [4, "d108-detail"], [5, "strokino-hero"], [5, "strokino-detail"], [0, "vista-room"], [0, "vista-surface"], [1, "auto-zones"], [1, "auto-film"], [4, "auto-interior"], [4, "auto-hero"], [3, "auto-detail"], [3, "auto-optic"], [2, "sauna-sauna"], [2, "sauna-small"], [2, "sauna-steam"], [2, "sauna-water"], [5, "sauna-hot"], [5, "sauna-warm"], [5, "sauna-hero"]].map(([idx,code])=>({idx,code,ink:'assets/wall/'+code+'-k.webp',color:'assets/wall/'+code+'-c.webp'}));
-const nicheByProject=['interior','auto','retreat','auto','auto','retreat'];
+const allFrames=[[0, "vista-hero"], [0, "vista-detail"], [1, "ab-hero"], [1, "ab-detail"], [2, "bath-hero"], [2, "bath-detail"], [3, "pdr-hero"], [3, "pdr-detail"], [4, "d108-hero"], [4, "d108-detail"], [5, "strokino-hero"], [5, "strokino-detail"], [6, "asia-spa-hero"], [6, "asia-spa-detail"], [6, "asia-spa-tea"], [6, "asia-spa-heat"], [7, "beloe-oblako-hero"], [7, "beloe-oblako-detail"], [7, "beloe-oblako-stair"], [7, "beloe-oblako-room"], [0, "vista-room"], [0, "vista-surface"], [1, "auto-zones"], [1, "auto-film"], [4, "auto-interior"], [4, "auto-hero"], [3, "auto-detail"], [3, "auto-optic"], [2, "sauna-sauna"], [2, "sauna-small"], [2, "sauna-steam"], [2, "sauna-water"], [5, "sauna-hot"], [5, "sauna-warm"], [5, "sauna-hero"]].map(([idx,code])=>({idx,code,ink:'assets/wall/'+code+'-k.webp',color:'assets/wall/'+code+'-c.webp'}));
+const nicheByProject=['interior','auto','retreat','auto','auto','retreat','retreat','interior'];
 const groups=['auto','retreat','interior'].map(n=>allFrames.filter(v=>nicheByProject[v.idx]===n));
 const theta=12*Math.PI/180,co=Math.cos(theta),si=Math.sin(theta),mod=(n,m)=>(n%m+m)%m;
 let W=310,H=185,cols=1,rows=1,width=0,height=0,gridKey='',pool=[],frame=0,last=0;
@@ -37,7 +39,7 @@ function makeTile(){
 // (C+2R) mod 3 is a proper colouring of the infinite rectangular lattice:
 // horizontal neighbours differ by 1, vertical neighbours by 2, including negatives and wrap seams.
 function frameAt(C,R){const g=mod(C+2*R,3),items=groups[g];
- const bank=Math.floor((C+2*R)/3),stride=[7,3,3][g];
+ const bank=Math.floor((C+2*R)/3),stride=[7,4,3][g];
  return items[mod(bank*stride+R*5+Math.floor(R/3)*2,items.length)]}
 function geometry(){
  geometryDirty=false;const w=wall.clientWidth,h=wall.clientHeight;
