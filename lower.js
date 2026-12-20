@@ -29,8 +29,8 @@ const practices={
  ['Redesigns & turnkey AI prototypes','Try a working prototype first, then take the chosen direction to launch.','Review the current site, prototype the flow, design and adapt it.','A tested prototype through to a finished launch.','Prototype / launch']]
 };
 const facets={ru:['Все','Интерфейсы','Авто','Отдых','Интерьер'],en:['All','Interfaces','Automotive','Retreats','Interiors']};
-const marks=[[1,4],[1,2],[3],[1,2],[2],[3],[1,3],[1,4],[1]];
-const tags={ru:[['2D-примерка','Габариты'],['Зоны плёнки','Запрос'],['Подбор бани','Визит'],['Гид по фото','Выбор детали'],['Пакеты оклейки','Зоны'],['Длительность','Гости'],['Спа-свидание','Оформление'],['CAD-план','Маршрут'],['AI + CLIP','Windows · GitHub']],en:[['2D fitting','Clearance'],['Film zones','Enquiry'],['Bath selection','Visit'],['Photo guide','Panel choice'],['Film packages','Zones'],['Session length','Guests'],['Spa date','Add-ons'],['CAD plan','Brief flow'],['AI + CLIP','Windows · GitHub']]};
+const marks=[[1,4],[1,2],[3],[1,2],[2],[3],[1,3],[1,4],[1],[1],[1,2]];
+const tags={ru:[['2D-примерка','Габариты'],['Зоны плёнки','Запрос'],['Подбор бани','Визит'],['Гид по фото','Выбор детали'],['Пакеты оклейки','Зоны'],['Длительность','Гости'],['Спа-свидание','Оформление'],['CAD-план','Маршрут'],['AI + CLIP','Windows · GitHub'],['3D-турбийон','7 слоёв'],['5 миров · 3D','4K-постеры']],en:[['2D fitting','Clearance'],['Film zones','Enquiry'],['Bath selection','Visit'],['Photo guide','Panel choice'],['Film packages','Zones'],['Session length','Guests'],['Spa date','Add-ons'],['CAD plan','Brief flow'],['AI + CLIP','Windows · GitHub'],['3D tourbillon','7 layers'],['5 worlds · 3D','4K posters']]};
 const shades=['#9c745a','#b04156','#5b8a85'];
 const seq=one('#chapters'),stage=one('#screen'),film=one('#cutFrames'),reelExit=one('.cut-rail a'),garden=one('.garden'),tint=one('.cut-tint'),desktop=matchMedia('(min-width: 760px)'),lowHeight=matchMedia('(max-height: 520px)'),fine=matchMedia('(hover: hover) and (pointer: fine)');
 const lighting=shades.map(col=>{const el=card('i');el.style.setProperty('--tone',col);tint.append(el);return el});
