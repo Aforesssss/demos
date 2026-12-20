@@ -1,0 +1,25 @@
+# 3D Models License & Attribution (CC-BY-4.0)
+
+Both 3D models used in 911 // MULTIVERSE are licensed under Creative Commons Attribution 4.0 International (CC-BY-4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+1. Porsche 911 Turbo S (992) with interior
+   - File: porsche_911_with_interior.glb
+   - Title: Porsche 911 with interior
+   - Author: n.brizitskaya (https://sketchfab.com/n.brizitskaya)
+   - Source: https://sketchfab.com/3d-models/porsche-911-with-interior-877b1bc1739f4a2bb65d62fd7ffd9f75
+   - License: CC-BY-4.0
+
+2. Porsche 911 GT3 RS (992)
+   - File: porsche_gt3_rs.glb
+   - Title: Porsche GT3 RS
+   - Author: Black Snow (https://sketchfab.com/BlackSnow02)
+   - Source: https://sketchfab.com/3d-models/porsche-gt3-rs-e738eae819c34d19a31dd066c45e0f3d
+   - License: CC-BY-4.0
+
+Note: Keep visible attribution for both authors in the application footer / info modal.
+
+911 // MULTIVERSE changes by Afores
+Mesh compression with Draco, WebP texture conversion and resizing, scale and orientation
+normalization, closed door pose, lighting, paint, custom shaders and dynamic licence plates.
+The source meshes are attributed above. This is an independent fan project.
